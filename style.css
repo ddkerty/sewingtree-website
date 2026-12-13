@@ -167,7 +167,6 @@ h3 { font-weight: 500; }
 .hero-title h1 + .hero-description { margin-top: 24px; }
 .hero-description { font-size: var(--t-14); line-height: 1.9; color: var(--muted); margin-bottom: 30px; }
 .hero-title .underlink { align-self: flex-start; }
-.hero-title .hero-store { margin-top: 14px; }
 .hero-stats {
   font-size: var(--t-12);
   letter-spacing: .04em;
